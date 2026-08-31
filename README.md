@@ -1,3 +1,5 @@
+
+
 lua-performance
 ===============
 
@@ -76,7 +78,7 @@ function case_b()
 end
 
 return {
-    name = "example"
+    name = "example",
     desc = "example of case."
     cases = {
         { name = "case A", entry = case_a },
